@@ -1,5 +1,8 @@
 # 🌌 Nexus Interactive | Boutique de Software & IA Premium
 
+![Hero Screenshot](hero-screenshot.png)
+
+
 Nexus Interactive é uma landing page de altíssimo nível (Awwwards Style) desenvolvida para representar uma **Boutique de Engenharia de Software, Inteligência Artificial Avançada e Experiências Digitais Premium**. 
 
 O projeto combina uma estética minimalista e futurista a interações físicas e de animação altamente fluidas para entregar uma experiência imersiva de nível mundial.
