@@ -16,9 +16,6 @@ export default function Home() {
   useEffect( () => {
     (
       async () => {
-          const LocomotiveScroll = (await import('locomotive-scroll')).default
-          const locomotiveScroll = new LocomotiveScroll();
-
           setTimeout( () => {
             setIsLoading(false);
             document.body.style.cursor = 'default'
@@ -26,6 +23,31 @@ export default function Home() {
           }, 2000)
       }
     )()
+  }, [])
+
+  useEffect( () => {
+    let lenis;
+    const initLenis = async () => {
+      const Lenis = (await import('@studio-freight/lenis')).default;
+      const gsap = (await import('gsap')).default;
+      
+      lenis = new Lenis({
+        duration: 1.5, // Peso suave premium
+        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+      });
+
+      gsap.ticker.add((time) => {
+        lenis.raf(time * 1000);
+      });
+
+      gsap.ticker.lagSmoothing(0);
+    }
+    
+    initLenis();
+
+    return () => {
+      if (lenis) lenis.destroy();
+    }
   }, [])
 
   return (

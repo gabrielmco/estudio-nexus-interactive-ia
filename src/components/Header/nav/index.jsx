@@ -9,24 +9,24 @@ import Footer from './Footer';
 
 const navItems = [
   {
-    title: "Home",
+    title: "Início",
     href: "/",
   },
   {
-    title: "Work",
+    title: "Projetos",
     href: "/work",
   },
   {
-    title: "About",
+    title: "Sobre",
     href: "/about",
   },
   {
-    title: "Contact",
+    title: "Contato",
     href: "/contact",
   },
 ]
 
-export default function index() {
+export default function Index() {
 
   const pathname = usePathname();
   const [selectedIndicator, setSelectedIndicator] = useState(pathname);
@@ -42,7 +42,7 @@ export default function index() {
        <div className={styles.body}>
             <div onMouseLeave={() => {setSelectedIndicator(pathname)}} className={styles.nav}>
                     <div className={styles.header}>
-                        <p>Navigation</p>
+                        <p>Navegação</p>
                     </div>
                     {
                       navItems.map( (data, index) => {

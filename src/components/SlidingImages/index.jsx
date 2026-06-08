@@ -6,42 +6,42 @@ import Image from 'next/image';
 const slider1 = [
     {
         color: "#e3e5e7",
-        src: "c2.jpg"
+        src: "slide_c2.jpg"
     },
     {
         color: "#d6d7dc",
-        src: "decimal.jpg"
+        src: "slide_decimal.jpg"
     },
     {
         color: "#e3e3e3",
-        src: "funny.jpg"
+        src: "slide_funny.jpg"
     },
     {
         color: "#21242b",
-        src: "google.jpg"
+        src: "slide_google.jpg"
     }
 ]
 
 const slider2 = [
     {
         color: "#d4e3ec",
-        src: "maven.jpg"
+        src: "slide_maven.jpg"
     },
     {
         color: "#e5e0e1",
-        src: "panda.jpg"
+        src: "slide_panda.jpg"
     },
     {
         color: "#d7d4cf",
-        src: "powell.jpg"
+        src: "slide_powell.jpg"
     },
     {
         color: "#e1dad6",
-        src: "wix.jpg"
+        src: "slide_wix.jpg"
     }
 ]
 
-export default function index() {
+export default function Index() {
 
     const container = useRef(null);
     const { scrollYProgress } = useScroll({
